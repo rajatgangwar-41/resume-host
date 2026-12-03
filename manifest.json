@@ -1,7 +1,7 @@
 {
   "version": 1,
   "retentionDays": 90,
-  "updated": "2026-12-02T12:55:49Z",
+  "updated": "2026-12-03T02:06:34Z",
   "applications": [
     {
       "id": "apple-200694892-1052",
@@ -208,23 +208,6 @@
       "legacy": []
     },
     {
-      "id": "neogencode-technologies-flutter-developer",
-      "tag": "NeoGenCode Technologies - Flutter Developer",
-      "company": "NeoGenCode Technologies",
-      "role": "Flutter Developer",
-      "jobId": "",
-      "date": "2026-09-11",
-      "files": {
-        "resume": "Company/NeoGenCode-Technologies/Flutter-Developer_2026-09-11.pdf",
-        "coverLetter": "Cover Letter/NeoGenCode-Technologies/Flutter-Developer_2026-09-11.pdf",
-        "resumeP1": "Company/NeoGenCode-Technologies/Flutter-Developer_2026-09-11_P1.pdf",
-        "coverLetterP1": "Cover Letter/NeoGenCode-Technologies/Flutter-Developer_2026-09-11_P1.pdf",
-        "linkedin": "LinkedIn/NeoGenCode-Technologies/Flutter-Developer_2026-09-11.txt",
-        "prepare": "Prepare/NeoGenCode-Technologies/Flutter-Developer_2026-09-11.pdf"
-      },
-      "legacy": []
-    },
-    {
       "id": "neogencode-technologies-full-stack-developer-react-php-node",
       "tag": "NeoGenCode Technologies - Full Stack Developer (React, PHP, Node)",
       "company": "NeoGenCode Technologies",
@@ -242,19 +225,19 @@
       "legacy": []
     },
     {
-      "id": "hyrhub-backend-engineer-python-golang",
-      "tag": "HyrHub - Backend Engineer (Python, Golang)",
-      "company": "HyrHub",
-      "role": "Backend Engineer (Python, Golang)",
+      "id": "neogencode-technologies-flutter-developer",
+      "tag": "NeoGenCode Technologies - Flutter Developer",
+      "company": "NeoGenCode Technologies",
+      "role": "Flutter Developer",
       "jobId": "",
       "date": "2026-09-11",
       "files": {
-        "resume": "Company/HyrHub/Backend-Engineer-Python-Golang_2026-09-11.pdf",
-        "coverLetter": "Cover Letter/HyrHub/Backend-Engineer-Python-Golang_2026-09-11.pdf",
-        "resumeP1": "Company/HyrHub/Backend-Engineer-Python-Golang_2026-09-11_P1.pdf",
-        "coverLetterP1": "Cover Letter/HyrHub/Backend-Engineer-Python-Golang_2026-09-11_P1.pdf",
-        "linkedin": "LinkedIn/HyrHub/Backend-Engineer-Python-Golang_2026-09-11.txt",
-        "prepare": "Prepare/HyrHub/Backend-Engineer-Python-Golang_2026-09-11.pdf"
+        "resume": "Company/NeoGenCode-Technologies/Flutter-Developer_2026-09-11.pdf",
+        "coverLetter": "Cover Letter/NeoGenCode-Technologies/Flutter-Developer_2026-09-11.pdf",
+        "resumeP1": "Company/NeoGenCode-Technologies/Flutter-Developer_2026-09-11_P1.pdf",
+        "coverLetterP1": "Cover Letter/NeoGenCode-Technologies/Flutter-Developer_2026-09-11_P1.pdf",
+        "linkedin": "LinkedIn/NeoGenCode-Technologies/Flutter-Developer_2026-09-11.txt",
+        "prepare": "Prepare/NeoGenCode-Technologies/Flutter-Developer_2026-09-11.pdf"
       },
       "legacy": []
     },
@@ -272,6 +255,23 @@
         "coverLetterP1": "Cover Letter/HyrHub/Back-End-Engineer-Python-Golang-2-4yr_2026-09-11_P1.pdf",
         "linkedin": "LinkedIn/HyrHub/Back-End-Engineer-Python-Golang-2-4yr_2026-09-11.txt",
         "prepare": "Prepare/HyrHub/Back-End-Engineer-Python-Golang-2-4yr_2026-09-11.pdf"
+      },
+      "legacy": []
+    },
+    {
+      "id": "hyrhub-backend-engineer-python-golang",
+      "tag": "HyrHub - Backend Engineer (Python, Golang)",
+      "company": "HyrHub",
+      "role": "Backend Engineer (Python, Golang)",
+      "jobId": "",
+      "date": "2026-09-11",
+      "files": {
+        "resume": "Company/HyrHub/Backend-Engineer-Python-Golang_2026-09-11.pdf",
+        "coverLetter": "Cover Letter/HyrHub/Backend-Engineer-Python-Golang_2026-09-11.pdf",
+        "resumeP1": "Company/HyrHub/Backend-Engineer-Python-Golang_2026-09-11_P1.pdf",
+        "coverLetterP1": "Cover Letter/HyrHub/Backend-Engineer-Python-Golang_2026-09-11_P1.pdf",
+        "linkedin": "LinkedIn/HyrHub/Backend-Engineer-Python-Golang_2026-09-11.txt",
+        "prepare": "Prepare/HyrHub/Backend-Engineer-Python-Golang_2026-09-11.pdf"
       },
       "legacy": []
     },
@@ -451,174 +451,6 @@
       },
       "legacy": [
         "Antal-International---1788741154.pdf"
-      ]
-    },
-    {
-      "id": "tcs-4461694094",
-      "tag": "TCS - 4461694094",
-      "company": "TCS",
-      "role": "Senior .NET Full Stack Developer",
-      "jobId": "4461694094",
-      "date": "2026-09-03",
-      "files": {
-        "resume": "Company/TCS/Senior-NET-Full-Stack-Developer_4461694094_2026-09-03.pdf",
-        "coverLetter": "Cover Letter/TCS/Senior-NET-Full-Stack-Developer_4461694094_2026-09-03.pdf",
-        "resumeP1": "Company/TCS/Senior-NET-Full-Stack-Developer_4461694094_2026-09-03_P1.pdf",
-        "coverLetterP1": "Cover Letter/TCS/Senior-NET-Full-Stack-Developer_4461694094_2026-09-03_P1.pdf",
-        "linkedin": "LinkedIn/TCS/Senior-NET-Full-Stack-Developer_4461694094_2026-09-03.txt",
-        "prepare": "Prepare/TCS/Senior-NET-Full-Stack-Developer_4461694094_2026-09-03.pdf"
-      },
-      "legacy": [
-        "TCS---4461694094.pdf"
-      ]
-    },
-    {
-      "id": "parsons-r185565",
-      "tag": "Parsons - R185565",
-      "company": "Parsons",
-      "role": "Software Developer Intern",
-      "jobId": "R185565",
-      "date": "2026-09-03",
-      "files": {
-        "resume": "Company/Parsons/Software-Developer-Intern_R185565_2026-09-03.pdf",
-        "coverLetter": "Cover Letter/Parsons/Software-Developer-Intern_R185565_2026-09-03.pdf",
-        "resumeP1": "Company/Parsons/Software-Developer-Intern_R185565_2026-09-03_P1.pdf",
-        "coverLetterP1": "Cover Letter/Parsons/Software-Developer-Intern_R185565_2026-09-03_P1.pdf",
-        "linkedin": "LinkedIn/Parsons/Software-Developer-Intern_R185565_2026-09-03.txt",
-        "prepare": "Prepare/Parsons/Software-Developer-Intern_R185565_2026-09-03.pdf"
-      },
-      "legacy": [
-        "Parsons---R185565.pdf"
-      ]
-    },
-    {
-      "id": "l-t-lnt-se-ls-1713751",
-      "tag": "L&T - LNT_SE-LS_1713751",
-      "company": "L&T",
-      "role": "Software Engineer (D&DC Land Systems)",
-      "jobId": "LNT_SE-LS_1713751",
-      "date": "2026-09-03",
-      "files": {
-        "resume": "Company/L-T/Software-Engineer-D-DC-Land-Systems_LNT-SE-LS-1713751_2026-09-03.pdf",
-        "coverLetter": "Cover Letter/L-T/Software-Engineer-D-DC-Land-Systems_LNT-SE-LS-1713751_2026-09-03.pdf",
-        "resumeP1": "Company/L-T/Software-Engineer-D-DC-Land-Systems_LNT-SE-LS-1713751_2026-09-03_P1.pdf",
-        "coverLetterP1": "Cover Letter/L-T/Software-Engineer-D-DC-Land-Systems_LNT-SE-LS-1713751_2026-09-03_P1.pdf",
-        "linkedin": "LinkedIn/L-T/Software-Engineer-D-DC-Land-Systems_LNT-SE-LS-1713751_2026-09-03.txt"
-      },
-      "legacy": [
-        "LT---LNT_SE-LS_1713751.pdf"
-      ]
-    },
-    {
-      "id": "kuku-fm-395432",
-      "tag": "Kuku FM - 395432",
-      "company": "Kuku FM",
-      "role": "Frontend Developer",
-      "jobId": "395432",
-      "date": "2026-09-03",
-      "files": {
-        "resume": "Company/Kuku-FM/Frontend-Developer_395432_2026-09-03.pdf",
-        "coverLetter": "Cover Letter/Kuku-FM/Frontend-Developer_395432_2026-09-03.pdf",
-        "resumeP1": "Company/Kuku-FM/Frontend-Developer_395432_2026-09-03_P1.pdf",
-        "coverLetterP1": "Cover Letter/Kuku-FM/Frontend-Developer_395432_2026-09-03_P1.pdf",
-        "linkedin": "LinkedIn/Kuku-FM/Frontend-Developer_395432_2026-09-03.txt"
-      },
-      "legacy": [
-        "Kuku-FM---395432.pdf"
-      ]
-    },
-    {
-      "id": "harmonic-260140",
-      "tag": "Harmonic - 260140",
-      "company": "Harmonic",
-      "role": "Associate SW Development Engineer",
-      "jobId": "260140",
-      "date": "2026-09-03",
-      "files": {
-        "resume": "Company/Harmonic/Associate-SW-Development-Engineer_260140_2026-09-03.pdf",
-        "coverLetter": "Cover Letter/Harmonic/Associate-SW-Development-Engineer_260140_2026-09-03.pdf",
-        "resumeP1": "Company/Harmonic/Associate-SW-Development-Engineer_260140_2026-09-03_P1.pdf",
-        "coverLetterP1": "Cover Letter/Harmonic/Associate-SW-Development-Engineer_260140_2026-09-03_P1.pdf",
-        "linkedin": "LinkedIn/Harmonic/Associate-SW-Development-Engineer_260140_2026-09-03.txt",
-        "prepare": "Prepare/Harmonic/Associate-SW-Development-Engineer_260140_2026-09-03.pdf"
-      },
-      "legacy": [
-        "Harmonic---260140.pdf"
-      ]
-    },
-    {
-      "id": "fujitsu-11840",
-      "tag": "Fujitsu - 11840",
-      "company": "Fujitsu",
-      "role": "Software Engineer Apprentice",
-      "jobId": "11840",
-      "date": "2026-09-03",
-      "files": {
-        "resume": "Company/Fujitsu/Software-Engineer-Apprentice_11840_2026-09-03.pdf",
-        "coverLetter": "Cover Letter/Fujitsu/Software-Engineer-Apprentice_11840_2026-09-03.pdf",
-        "coverLetterP1": "Cover Letter/Fujitsu/Software-Engineer-Apprentice_11840_2026-09-03_P1.pdf",
-        "linkedin": "LinkedIn/Fujitsu/Software-Engineer-Apprentice_11840_2026-09-03.txt",
-        "prepare": "Prepare/Fujitsu/Software-Engineer-Apprentice_11840_2026-09-03.pdf"
-      },
-      "legacy": [
-        "Fujitsu---11840.pdf"
-      ]
-    },
-    {
-      "id": "dentsu-sokrati-r1128610",
-      "tag": "Dentsu (Sokrati) - R1128610",
-      "company": "Dentsu (Sokrati)",
-      "role": "Developer",
-      "jobId": "R1128610",
-      "date": "2026-09-03",
-      "files": {
-        "resume": "Company/Dentsu-Sokrati/Developer_R1128610_2026-09-03.pdf",
-        "coverLetter": "Cover Letter/Dentsu-Sokrati/Developer_R1128610_2026-09-03.pdf",
-        "resumeP1": "Company/Dentsu-Sokrati/Developer_R1128610_2026-09-03_P1.pdf",
-        "coverLetterP1": "Cover Letter/Dentsu-Sokrati/Developer_R1128610_2026-09-03_P1.pdf",
-        "linkedin": "LinkedIn/Dentsu-Sokrati/Developer_R1128610_2026-09-03.txt",
-        "prepare": "Prepare/Dentsu-Sokrati/Developer_R1128610_2026-09-03.pdf"
-      },
-      "legacy": [
-        "Dentsu-Sokrati---R1128610.pdf"
-      ]
-    },
-    {
-      "id": "bristol-myers-squibb-r1605676",
-      "tag": "Bristol Myers Squibb - R1605676",
-      "company": "Bristol Myers Squibb",
-      "role": "Associate Software Engineer",
-      "jobId": "R1605676",
-      "date": "2026-09-03",
-      "files": {
-        "resume": "Company/Bristol-Myers-Squibb/Associate-Software-Engineer_R1605676_2026-09-03.pdf",
-        "coverLetter": "Cover Letter/Bristol-Myers-Squibb/Associate-Software-Engineer_R1605676_2026-09-03.pdf",
-        "resumeP1": "Company/Bristol-Myers-Squibb/Associate-Software-Engineer_R1605676_2026-09-03_P1.pdf",
-        "coverLetterP1": "Cover Letter/Bristol-Myers-Squibb/Associate-Software-Engineer_R1605676_2026-09-03_P1.pdf",
-        "linkedin": "LinkedIn/Bristol-Myers-Squibb/Associate-Software-Engineer_R1605676_2026-09-03.txt",
-        "prepare": "Prepare/Bristol-Myers-Squibb/Associate-Software-Engineer_R1605676_2026-09-03.pdf"
-      },
-      "legacy": [
-        "Bristol-Myers-Squibb---R1605676.pdf"
-      ]
-    },
-    {
-      "id": "barclays-jr-0000123867",
-      "tag": "Barclays - JR-0000123867",
-      "company": "Barclays",
-      "role": "Full Stack Engineer",
-      "jobId": "JR-0000123867",
-      "date": "2026-09-03",
-      "files": {
-        "resume": "Company/Barclays/Full-Stack-Engineer_JR-0000123867_2026-09-03.pdf",
-        "coverLetter": "Cover Letter/Barclays/Full-Stack-Engineer_JR-0000123867_2026-09-03.pdf",
-        "resumeP1": "Company/Barclays/Full-Stack-Engineer_JR-0000123867_2026-09-03_P1.pdf",
-        "coverLetterP1": "Cover Letter/Barclays/Full-Stack-Engineer_JR-0000123867_2026-09-03_P1.pdf",
-        "linkedin": "LinkedIn/Barclays/Full-Stack-Engineer_JR-0000123867_2026-09-03.txt",
-        "prepare": "Prepare/Barclays/Full-Stack-Engineer_JR-0000123867_2026-09-03.pdf"
-      },
-      "legacy": [
-        "Barclays---JR-0000123867.pdf"
       ]
     }
   ],
