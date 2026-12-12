@@ -1,7 +1,7 @@
 {
   "version": 1,
   "retentionDays": 90,
-  "updated": "2026-12-11T19:25:24Z",
+  "updated": "2026-12-12T18:02:50Z",
   "applications": [
     {
       "id": "apple-200694892-1052",
@@ -51,23 +51,6 @@
         "coverLetterP1": "Cover Letter/IBM/Frontend-Developer-Confluent_138999_2026-11-15_P1.pdf",
         "linkedin": "LinkedIn/IBM/Frontend-Developer-Confluent_138999_2026-11-15.txt",
         "prepare": "Prepare/IBM/Frontend-Developer-Confluent_138999_2026-11-15.pdf"
-      },
-      "legacy": []
-    },
-    {
-      "id": "signett-founding-product-engineer",
-      "tag": "Signett - Founding Product Engineer",
-      "company": "Signett",
-      "role": "Founding Product Engineer, Developer Adoption",
-      "jobId": "",
-      "date": "2026-09-12",
-      "files": {
-        "resume": "Company/Signett/Founding-Product-Engineer-Developer-Adoption_2026-09-12.pdf",
-        "coverLetter": "Cover Letter/Signett/Founding-Product-Engineer-Developer-Adoption_2026-09-12.pdf",
-        "resumeP1": "Company/Signett/Founding-Product-Engineer-Developer-Adoption_2026-09-12_P1.pdf",
-        "coverLetterP1": "Cover Letter/Signett/Founding-Product-Engineer-Developer-Adoption_2026-09-12_P1.pdf",
-        "linkedin": "LinkedIn/Signett/Founding-Product-Engineer-Developer-Adoption_2026-09-12.txt",
-        "prepare": "Prepare/Signett/Founding-Product-Engineer-Developer-Adoption_2026-09-12.pdf"
       },
       "legacy": []
     }
